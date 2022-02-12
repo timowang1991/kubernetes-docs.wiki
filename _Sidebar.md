@@ -1,12 +1,12 @@
 **Kind**
-* [Ingress](Kind:-Ingress)
-* [Job](Kind:-Job)
-* [Secret](Kind:-Secret)
+* [Ingress](https://github.com/timowang1991/kubernetes-docs/wiki/Kind:-Ingress)
+* [Job](https://github.com/timowang1991/kubernetes-docs/wiki/Kind:-Job)
+* [Secret](https://github.com/timowang1991/kubernetes-docs/wiki/Kind:-Secret)
 
 ***
 
 **GCP**
-* [SQL Connect From K8s Engine](GCP:-SQL-Connect-From-K8s-Engine)
+* [SQL Connect From K8s Engine](https://github.com/timowang1991/kubernetes-docs/wiki/GCP:-SQL-Connect-From-K8s-Engine)
 
 ***
 
