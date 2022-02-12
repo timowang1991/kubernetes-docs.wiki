@@ -41,3 +41,15 @@ kubectl port-forward ipengine-net-benchmark-488656591-gjrpc 8000:8000
 ```
 
 * And open browser at http://localhost:8000
+
+<br/><br/>
+
+# kubectl logs
+```
+kubectl logs ipengine-net-benchmark-488656591-gjrpc
+```
+
+* if you have multiple containers in a pod, use `-c` to specify
+```
+kubectl logs ipengine-net-benchmark-488656591-gjrpc -c ipengine-net-benchmark
+```
