@@ -1,11 +1,11 @@
 # kubectl apply/delete
-## How to start
+## How to start pods
 ```
 kubectl apply -f k8s/
 kubectl get pods
 kubectl get deployments
 ```
-## How to stop
+## How to stop pods
 ```
 kubectl delete -f k8s
 ```
