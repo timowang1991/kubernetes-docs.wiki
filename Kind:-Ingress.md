@@ -1,7 +1,7 @@
 # Resource
 * [NGINX Ingress Controller Official Docs](https://kubernetes.github.io/ingress-nginx/)
 
-<br/<br/>
+<br/><br/>
 
 # Installation
 before using `ingress-nginx`, need to execute this first
