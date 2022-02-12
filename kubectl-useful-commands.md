@@ -12,6 +12,14 @@ kubectl delete -f k8s
 
 <br/><br/>
 
+# k8s persistent volume
+```
+kubectl get pv  # persistent volume
+kubectl get pvc
+```
+
+<br/><br/>
+
 # kubectl exec
 ```
 kubectl exec -it ipengine-net-benchmark-488656591-gjrpc /bin/bash
