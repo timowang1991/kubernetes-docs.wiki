@@ -14,3 +14,4 @@
 **Miscellaneous**
 * [k8s dashboard](k8s-dashboard)
 * [Kubectl Useful Commands](kubectl-useful-commands)
+* [kustomize](https://github.com/timowang1991/kustomize-example)
