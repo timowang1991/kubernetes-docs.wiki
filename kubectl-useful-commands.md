@@ -53,3 +53,31 @@ kubectl logs ipengine-net-benchmark-488656591-gjrpc
 ```
 kubectl logs ipengine-net-benchmark-488656591-gjrpc -c ipengine-net-benchmark
 ```
+
+<br/><br/>
+
+# kubectl context
+```
+kubectl config get-contexts
+CURRENT   NAME                                       CLUSTER                                    AUTHINFO                       NAMESPACE
+*         docker-desktop                             docker-desktop                             docker-desktop
+```
+
+```
+kubectl config use-context docker-desktop
+```
+
+<br/><br/>
+
+# kubectl namespace
+```
+kubectl get namespace
+kubectl create namespace my-namespace
+kubectl delete namespace my-namespace
+kubectl config set-context --current --namespace=my-namespace
+```
+
+```
+kubectl get pods -n my-namespace
+kubectl exec -n my-namespace -it ipengine-net-benchmark-488656591-gjrpc -- sh
+```
