@@ -13,7 +13,8 @@ kubectl proxy
 * open browser: http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kubernetes-dashboard:/proxy/
   * if you see empty dashboard, log out then log in again with the token in the next step
 
-* get token
+* get token if you need to login
+![image](https://user-images.githubusercontent.com/5511042/153694900-5f7af0ca-bff6-431a-a6d0-4f4052e71da2.png)
 ```
 kubectl -n kubernetes-dashboard get secret $(kubectl -n kubernetes-dashboard get sa/admin-user -o jsonpath="{.secrets[0].name}") -o go-template="{{.data.token | base64decode}}"
 ```
