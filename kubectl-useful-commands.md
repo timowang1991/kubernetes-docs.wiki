@@ -22,6 +22,7 @@ kubectl get pvc
 
 # kubectl exec
 ```
+kubectl get pods
 kubectl exec -it ipengine-net-benchmark-488656591-gjrpc /bin/bash
 ```
 
@@ -31,3 +32,12 @@ kubectl exec -it ipengine-net-benchmark-488656591-gjrpc -c ipengine-net-benchmar
 ```
 
 <br/><br/>
+
+# kubectl port-forward
+* If you have permission to your pod which is running a server on port 8000, run the following
+```
+kubectl get pods
+kubectl port-forward ipengine-net-benchmark-488656591-gjrpc 8000:8000
+```
+
+* And open browser at http://localhost:8000
