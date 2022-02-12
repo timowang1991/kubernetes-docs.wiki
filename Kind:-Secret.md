@@ -47,3 +47,8 @@ spec:
 kubectl create secret generic pgpassword --from-literal PGPASSWORD=password123
 kubectl get secrets
 ```
+
+<br/><br/>
+
+# Github Action that turns env file to k8s secret
+* [timowang1991 / github-actions-envfile-to-k8s-secret](https://github.com/timowang1991/github-actions-envfile-to-k8s-secret)
