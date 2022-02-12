@@ -59,6 +59,7 @@ kubectl logs ipengine-net-benchmark-488656591-gjrpc -c ipengine-net-benchmark
 # kubectl context
 ```
 kubectl config get-contexts
+
 CURRENT   NAME                 CLUSTER            AUTHINFO           NAMESPACE
 *         docker-desktop       docker-desktop     docker-desktop
 ```
