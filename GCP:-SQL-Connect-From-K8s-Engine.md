@@ -8,7 +8,7 @@
 
 1. [Enable Workload Identity](https://cloud.google.com/kubernetes-engine/docs/how-to/workload-identity): Must go through every step on this page.
 2. Go back to [Use Workload Identity](https://cloud.google.com/sql/docs/mysql/connect-kubernetes-engine#workload-identity) and complete the rest with `Workload Identity` steps and `Cloud SQL Proxy` as a sidecar steps.
-3. In your k8s server container that connects to the `Cloud SQL Proxy`, use `127.0.0.1` as the host
+3. Use `127.0.0.1` as the host in your k8s server container that connects to the `Cloud SQL Proxy`.
 ```yaml
 apiVersion: apps/v1
 kind: Deployment
