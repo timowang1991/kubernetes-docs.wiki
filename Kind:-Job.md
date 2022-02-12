@@ -1,8 +1,14 @@
 # What is this?
 One time job. As pods successfully complete, the Job tracks the successful completions.
 
+<br/><br/>
+
 # Resources
-* [kubernetes jobs](https://kubernetes.io/docs/concepts/workloads/controllers/job/)
+* [kubernetes jobs official doc](https://kubernetes.io/docs/concepts/workloads/controllers/job/)
+
+<br/><br/>
+
+# Example
 ```yaml
 apiVersion: batch/v1
 kind: Job
