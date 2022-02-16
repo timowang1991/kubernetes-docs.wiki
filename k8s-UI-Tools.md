@@ -7,16 +7,6 @@
 
 <br/><br/>
 
-### How to stop
-
-```
-kubectl delete -f k8s/dash-admin-user.yaml
-kubectl delete -f k8s/dash-clusterrole.yaml
-kubectl proxy
-```
-
-<br/><br/>
-
 # [k8s lens](https://k8slens.dev/)
 
 
