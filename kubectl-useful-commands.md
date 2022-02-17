@@ -82,3 +82,19 @@ kubectl config set-context --current --namespace=my-namespace
 kubectl get pods -n my-namespace
 kubectl exec -n my-namespace -it ipengine-net-benchmark-488656591-gjrpc -- sh
 ```
+
+<br/><br/>
+
+# kubectl wait
+
+```
+kubectl wait --for=condition=complete --timeout=30s job/myjob
+```
+
+<br/><br/>
+
+# kubectl rollout status
+
+```
+kubectl rollout status deployment/some-deployment
+```
