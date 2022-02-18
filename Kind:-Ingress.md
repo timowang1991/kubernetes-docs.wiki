@@ -22,3 +22,9 @@ kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/cont
 ### Reference
 * [ingress-nginx user guide](https://kubernetes.github.io/ingress-nginx/user-guide/nginx-configuration/annotations/#external-authentication)
 * [Authenticate requests to apps on kubernetes using Nginx-Ingress and an AuthService.](https://medium.com/@ankit.wal/authenticate-requests-to-apps-on-kubernetes-using-nginx-ingress-and-an-authservice-37bf189670ee)
+
+
+<br/><br/>
+
+## CORS
+* [Kusk: Configuring your Ingress Controller for CORS with OpenAPI](https://kubeshop.io/blog/kusk-configuring-your-ingress-controller-for-cors-with-openapi)
